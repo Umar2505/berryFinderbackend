@@ -1,0 +1,112 @@
+# =========================
+# ENV FILES (SECRETS)
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# VIRTUAL ENVIRONMENTS
+# =========================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================
+# PYTHON CACHE
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc.*
+*.py,cover
+
+# =========================
+# JUPYTER NOTEBOOKS
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# LOGS
+# =========================
+*.log
+logs/
+*.out
+*.err
+
+# =========================
+# DATA / MODELS (ML PROJECTS)
+# =========================
+data/
+datasets/
+models/
+checkpoints/
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+
+# =========================
+# BUILD / DIST
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# SYSTEM FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / EDITOR
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# TEST / COVERAGE
+# =========================
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+
+# =========================
+# DOCKER
+# =========================
+*.pid
+*.seed
+
+# =========================
+# NODE (if fullstack)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# TEMP FILES
+# =========================
+tmp/
+temp/
+*.tmp
+
+# =========================
+# OS / MISC
+# =========================
+*.bak
+*.backup
+*.old
